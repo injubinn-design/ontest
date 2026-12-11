@@ -1,0 +1,6 @@
+*.pdf
+.env
+.env.*
+*.txt
+ontest_work/
+청크.csv
