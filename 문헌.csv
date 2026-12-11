@@ -1,2 +1,22 @@
-﻿문헌ID,제목,저널,쪽수,DOI
-D01,"Allium tuberosum extract attenuates dexamethasone-induced muscle atrophy by modulating the PI3K/AKT pathway",Food Bioscience 85 (2026) 109978,12,10.1016/j.fbio.2026.109978
+﻿문헌ID,제목,저널,쪽수,DOI,연도,구분,비고
+D01,Allium tuberosum extract attenuates dexamethasone-induced muscle atrophy by modulating the PI3K/AKT pathway,Food Bioscience 85 (2026) 109978,12,10.1016/j.fbio.2026.109978,2026,본문,
+D02,Allium tuberosum-derived nanovesicles with anti-inflammatory properties prevent DSS-induced colitis and modify the gut microbiome,"Food & Function 15(14), 7641-7657",,,2024,참고,부추
+D03,Allium tuberosum: Antidiabetic and hepatoprotective activities,"Food Research International 102, 681-689",,,2017,참고,부추
+D04,Comparison of different processed products of Allium tuberosum Rottler for the treatment of mice asthenozoospermia,"Translational Andrology and Urology 13(10), 2209",,,2024,참고,부추
+D05,Alliaceae vegetable consumption and sarcopenia: Findings from the TCLSIH cohort study,"Food & Function 16(5), 2084-2095",,10.1039/d3fo05623f,2025,참고,부추·근감소증
+D06,Z-ajoene from crushed garlic alleviates cancer-induced skeletal muscle atrophy,"Nutrients 11(11), 2724",,,2019,참고,Allium·근위축
+D07,Potential of lycii radicis cortex as an ameliorative agent for skeletal muscle atrophy,"Pharmaceuticals 17(4), 462",,,2024,참고,DEX 근위축
+D08,Identification of Peucedanum japonicum Thunb. extract components and their protective effects against dexamethasone-induced muscle atrophy,"Phytomedicine 128, 155449",,,2024,참고,DEX 근위축
+D09,"Isoliquiritigenin, an extract from Licorice, attenuates dexamethasone-induced muscle atrophy via Akt/mTOR pathway","Molecular Nutrition & Food Research 69(7), e70000",,,2025,참고,DEX 근위축
+D10,Dehydroandrographolide succinate attenuates dexamethasone-induced skeletal muscle atrophy by regulating Akt/GSK3 and MuRF-1 pathways,"European Journal of Pharmacology 990, 177265",,,2025,참고,DEX 근위축
+D11,Lonafarnib protects against muscle atrophy induced by dexamethasone,"Journal of Cachexia, Sarcopenia and Muscle 16(1), e13665",,,2025,참고,DEX 근위축
+D12,Irisin prevents dexamethasone-induced atrophy in C2C12 myotubes,"Pflugers Archiv - European Journal of Physiology 472(4), 495-502",,,2020,참고,DEX 근위축
+D13,Fermented red ginseng extract improves sarcopenia-related muscle atrophy in old mice through regulation of muscle protein metabolism,"Food Science and Biotechnology 34(3), 793-802",,,2025,참고,근감소증
+D14,Kaempferol-enhanced migration and differentiation of C2C12 myoblasts via ITG1B/FAK/Paxillin and IGF1R/AKT/mTOR signaling pathways,"Molecular Nutrition & Food Research 68(14), e2300685",,10.1002/mnfr.202300685,2024,참고,성분: 캠페롤
+D15,"Kaempferol improves exercise performance by regulating glucose uptake, mitochondrial biogenesis, and protein synthesis via PI3K/AKT and MAPK signaling pathways","Foods 13(7), 1068",,,2024,참고,성분: 캠페롤
+D16,Ferulic acid regulates muscle fiber type formation through the Sirt1/AMPK signaling pathway,"Food & Function 10(1), 259-265",,,2019,참고,성분: 페룰산
+D17,Caffeic acid alleviates skeletal muscle atrophy in 5/6 nephrectomy rats through the TLR4/MYD88/NF-kB pathway,"Biomedicine & Pharmacotherapy 174, 116556",,,2024,참고,성분: 카페산
+D18,Glucocorticoid-induced skeletal muscle atrophy,"International Journal of Biochemistry & Cell Biology 45(10), 2163-2172",,10.1016/j.biocel.2013.05.036,2013,참고,DEX 기전
+D19,Glucocorticoids induce bone and muscle atrophy by tissue-specific mechanisms upstream of E3 ubiquitin ligases,"Endocrinology 158(3), 664-677",,10.1210/en.2016-1779,2017,참고,DEX 기전
+D20,Mechanisms of muscle atrophy and hypertrophy: Implications in health and disease,"Nature Communications 12(1), 330",,,2021,참고,근위축 기전
+D21,Handelin alleviates cachexia- and aging-induced skeletal muscle atrophy by improving protein homeostasis and inhibiting inflammation,"Journal of Cachexia, Sarcopenia and Muscle 15(1), 173-188",,,2024,참고,근위축 기전
