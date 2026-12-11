@@ -1,34 +1,41 @@
-﻿관계ID,주어,주어유형,관계,목적어,목적어유형,문헌,쪽,청크ID,근거
-R01,"Allium tuberosum",원료,추출됨,"50% 에탄올 추출(1:20, 100℃, 3h)",공정,D01,2,D01-p02-2.1,"garlic chives mixed with 50% ethanol 1:20, extracted at 100C for 3 h"
-R02,"50% 에탄올 추출(1:20, 100℃, 3h)",공정,이어짐,"동결건조",공정,D01,2,D01-p02-2.1,"The extract was freeze-dried and used as a sample"
-R03,"50% 에탄올 추출(1:20, 100℃, 3h)",공정,산물,"ATE",산물,D01,2,D01-p02-2.1,"freeze-dried extract = ATE (single batch)"
-R04,"ATE",산물,값,"총페놀 40.98 mg GAE/g",값,D01,3,D01-p03-3.1,"ATE contained 40.98 ± 0.74 mg GAE/g phenolic compounds"
-R05,"ATE",산물,값,"총플라보노이드 11.92 mg CE/g",값,D01,3,D01-p03-3.1,"11.92 ± 0.81 mg CE/g flavonoids"
-R06,"ATE",산물,값,"DPPH IC50 8.13 mg/mL",값,D01,3,D01-p03-3.1,"DPPH IC50 8.13 ± 0.62 mg/mL"
-R07,"ATE",산물,값,"ABTS IC50 3.09 mg/mL",값,D01,3,D01-p03-3.1,"ABTS IC50 3.09 ± 0.28 mg/mL"
-R08,"ATE",산물,투여조건,"ATE 50-200 µg/mL 24h",조건,D01,2,D01-p02-2.4,"differentiated C2C12 myotubes treated with 50-200 µg/mL ATE for 24 h"
-R09,"ATE",산물,투여조건,"ATE 500 mg/kg/day 경구 3주",조건,D01,3,D01-p03-2.6,"oral administration of 500 mg/kg ATE"
-R10,"DEX",대상,유도조건,"DEX 300 µM 24h (C2C12)",조건,D01,2,D01-p02-2.4,"atrophy induced with 300 µM dexamethasone for 24 h"
-R11,"DEX",대상,유도조건,"DEX 1 mg/kg/day 복강 3주",조건,D01,3,D01-p03-2.6,"i.p. injection of dexamethasone 1 mg/kg body weight/day"
-R12,"DEX 300 µM 24h (C2C12)",조건,적용대상,"C2C12 근관세포",대상,D01,2,D01-p02-2.4,"C2C12 myotubes"
-R13,"DEX 1 mg/kg/day 복강 3주",조건,적용대상,"ICR 마우스",대상,D01,3,D01-p03-2.6,"ten-week-old male ICR mice"
-R14,"DEX",대상,유발,"근육 위축(DEX 유도)",대상,D01,6,D01-p06-4,"DEX, a catabolic glucocorticoid, was used to induce sarcopenia-like muscle atrophy"
-R15,"DEX",대상,억제,"PI3K/AKT/mTOR 합성 경로",대상,D01,7,D01-p07-4,"DEX is known to suppress PI3K and AKT activity"
-R16,"DEX",대상,증가,"MuRF1",대상,D01,5,D01-p05-3.5,"DEX increased MuRF-1 and Atrogin-1 expression"
-R17,"DEX",대상,증가,"Atrogin-1",대상,D01,5,D01-p05-3.5,"DEX increased MuRF-1 and Atrogin-1 expression"
-R18,"ATE",산물,활성화,"PI3K/AKT/mTOR 합성 경로",대상,D01,5,D01-p05-3.5,"phosphorylation of mTOR and AKT increased; PI3K, AKT, mTOR, S6K1 mRNA improved in ATE group"
-R19,"ATE",산물,억제,"MuRF1",대상,D01,5,D01-p05-3.5,"In the ATE group, the gene expression level was effectively suppressed"
-R20,"ATE",산물,억제,"Atrogin-1",대상,D01,4,D01-p04-3.2,"Atrogin-1 suppressed by ATE, returning to CON level at 100 µg/mL and above"
-R21,"ATE",산물,증가,"MyoD / myogenin",대상,D01,4,D01-p04-3.5,"MyoD mRNA and myogenin protein significantly increased in ATE group"
-R22,"ATE",산물,회복,"근섬유 유형 Myh(7/2/1/4)",대상,D01,5,D01-p05-3.5,"DEX decreased Myh2/1/4; ATE group significantly restored them"
-R23,"ATE",산물,증가,"IL-10",대상,D01,5,D01-p05-3.7,"IL-10 decreased by DEX and dose-dependently up-regulated by ATE"
-R24,"ATE",산물,증가,"IGF-1R",대상,D01,5,D01-p05-3.7,"reduced IGF-1R expression dose-dependently increased by ATE"
-R25,"ATE",산물,회복,"악력·근육량·섬유 단면적(CSA)",값,D01,4,D01-p04-3.4,"muscle weights, CSA and grip strength restored in the ATE group"
-R26,"악력·근육량·섬유 단면적(CSA)",값,지표,"근육 위축(DEX 유도)",대상,D01,4,D01-p04-3.3,"grip strength / muscle weight / CSA decreased in DEX group"
-R27,"ATE",산물,완화,"근육 위축(DEX 유도)",대상,D01,1,D01-p01-Abstract,"ATE restored DEX-impaired muscle mass, strength and fiber CSA"
-R28,"ATE",산물,네트워크표적,"네트워크약리학 표적 25개(75 KEGG 경로)",값,D01,5,D01-p05-3.7,"238 compound genes, 331 sarcopenia genes, 25 overlap; 75 KEGG pathways"
-R29,"네트워크약리학 표적 25개(75 KEGG 경로)",값,포함,"IL-10",대상,D01,8,D01-p08-4,"enrichment: TNF-α, IL-6, IL-10 signaling and IGF-1-related mechanisms"
-R30,"네트워크약리학 표적 25개(75 KEGG 경로)",값,포함,"IGF-1R",대상,D01,8,D01-p08-4,"enrichment: IGF-1-related mechanisms"
-R31,"ATE",산물,용도,"기능성 식품 소재",용도,D01,10,D01-p10-5,"ATE has potential as a functional food ingredient for preventing muscle loss"
-R32,"ATE",산물,용도,"근육 위축 완화(근육량·악력·단면적 회복)",용도,D01,10,D01-p10-5,"protective effects against DEX-induced muscle atrophy"
-R33,"Allium tuberosum",원료,원료,"ATE",산물,D01,2,D01-p02-2.1,"Garlic chives (Allium tuberosum) purchased from Shinan, Korea"
+﻿관계ID,주어ID,주어,관계,목적어ID,목적어,값,문헌,쪽,청크ID,근거(원문)
+R01,N01,부추(Allium tuberosum),투입(공정 입력),N02,"50% 에탄올 추출(1:20, 100℃, 3시간)",,D01,2,D01-p02-2.1,mixed with 50% ethanol at a ratio of 1:20
+R02,N02,"50% 에탄올 추출(1:20, 100℃, 3시간)",다음 공정,N03,동결건조,,D01,2,D01-p02-2.1,The extract was freeze-dried and used as a sample
+R03,N03,동결건조,산출,N04,부추 추출물(ATE),,D01,2,D01-p02-2.1,The extract was freeze-dried and used as a sample
+R04,N04,부추 추출물(ATE),원료는,N01,부추(Allium tuberosum),,D01,1,D01-p01-Abstract,Allium tuberosum extract (ATE)
+R05,N04,부추 추출물(ATE),총페놀 함량,N11,총페놀 40.98 ± 0.74 mg GAE/g,40.98 mg GAE/g,D01,3,D01-p03-3.1,ATE contained 40.98 ± 0.74 mg GAE/g of phenolic compounds
+R06,N04,부추 추출물(ATE),플라보노이드 함량,N12,플라보노이드 11.92 ± 0.81 mg CE/g,11.92 mg CE/g,D01,3,D01-p03-3.1,11.92 ± 0.81 mg CE/g of flavonoids
+R07,N04,부추 추출물(ATE),DPPH 항산화,N13,DPPH IC50 8.13 ± 0.62 mg/mL,8.13 mg/mL,D01,3,D01-p03-3.1,ATE exhibited a DPPH IC50 value of 8.13 ± 0.62 mg/mL
+R08,N04,부추 추출물(ATE),ABTS 항산화,N14,ABTS IC50 3.09 ± 0.28 mg/mL,3.09 mg/mL,D01,3,D01-p03-3.1,an ABTS IC50 value of 3.09 ± 0.28 mg/mL
+R09,N04,부추 추출물(ATE),세포 처리 조건,N06,ATE 50–200 μg/mL(C2C12),,D01,2,D01-p02-2.4,treated with 50-200 μg/mL ATE for 24 h
+R10,N04,부추 추출물(ATE),마우스 투여 조건,N05,ATE 500 mg/kg 경구(마우스),,D01,3,D01-p02-2.6,oral administration of 500 mg/kg ATE dissolved in distilled water
+R11,N06,ATE 50–200 μg/mL(C2C12),적용 대상,N09,C2C12 근관세포,,D01,2,D01-p02-2.4,Differentiated C2C12 myotubes were treated with 50-200 μg/mL ATE for 24 h
+R12,N05,ATE 500 mg/kg 경구(마우스),적용 대상,N10,ICR 마우스,,D01,3,D01-p02-2.6,oral administration of 500 mg/kg ATE dissolved in distilled water
+R13,N07,DEX 300 μM·24 h(세포),위축 유도,N09,C2C12 근관세포,,D01,2,D01-p02-2.4,muscle atrophy was induced by treating with 300 μM dexamethasone for 24 h
+R14,N08,DEX 1 mg/kg/일 복강(마우스),위축 유도,N10,ICR 마우스,,D01,3,D01-p02-2.6,intraperitoneal injection of dexamethasone at 1 mg/kg body weight/day
+R15,N04,부추 추출물(ATE),독성 없음,N15,세포독성 없음(10–1000 μg/mL),,D01,4,D01-p04-3.2,did not significantly affect C2C12 cell viability at any concentration tested from 10 to 1000 μg/mL
+R16,N05,ATE 500 mg/kg 경구(마우스),회복(악력),N19,악력,,D01,1,D01-p01-Abstract,"ATE treatment, particularly at 500 mg/kg, effectively restored DEX-impaired muscle mass, strength, and muscle fiber cross-sectional area"
+R17,N05,ATE 500 mg/kg 경구(마우스),회복(근육량),N20,근육량(대퇴사두근·전경골근·비복근),,D01,4,D01-p04-3.4,"The muscle weights, which were significantly reduced compared with the CON group, were improved in the ATE group"
+R18,N05,ATE 500 mg/kg 경구(마우스),증가(단면적),N21,근섬유 단면적(CSA),,D01,4,D01-p04-3.4,the cross-sectional area was significantly increased in the ATE group
+R19,N06,ATE 50–200 μg/mL(C2C12),억제(발현),N22,MuRF1,≥100 μg/mL에서 CON 수준,D01,4,D01-p04-3.2,"were significantly suppressed by ATE, returning to the level of the CON group at concentrations of 100 μg/mL and above"
+R20,N06,ATE 50–200 μg/mL(C2C12),억제(발현),N23,Atrogin-1,≥100 μg/mL에서 CON 수준,D01,4,D01-p04-3.2,"were significantly suppressed by ATE, returning to the level of the CON group at concentrations of 100 μg/mL and above"
+R21,N06,ATE 50–200 μg/mL(C2C12),회복(mRNA),N24,PI3K/AKT/mTOR 경로,mTOR·AKT,D01,4,D01-p04-3.2,were significantly decreased by DEX and were restored by ATE in a dose- dependent manner
+R22,N05,ATE 500 mg/kg 경구(마우스),억제(발현),N22,MuRF1,,D01,5,D01-p05-3.5,"In the ATE group, the gene expression level was effectively suppressed"
+R23,N05,ATE 500 mg/kg 경구(마우스),억제(발현),N23,Atrogin-1,,D01,5,D01-p05-3.5,"In the ATE group, the gene expression level was effectively suppressed"
+R24,N05,ATE 500 mg/kg 경구(마우스),회복(mRNA),N24,PI3K/AKT/mTOR 경로,PI3K·AKT·mTOR·S6K1,D01,5,D01-p05-3.5,"The mRNA expression levels of PI3K, AKT, mTOR, and S6K1, which were significantly decreased in the DEX group, improved in the ATE group"
+R25,N05,ATE 500 mg/kg 경구(마우스),증가(mRNA),N25,MyoD,,D01,4,D01-p04-3.5,The mRNA expression of MyoD was significantly increased in the ATE group
+R26,N05,ATE 500 mg/kg 경구(마우스),증가(단백질),N26,myogenin,,D01,4,D01-p04-3.5,the protein expression level of myogenin was significantly increased in the ATE group
+R27,N05,ATE 500 mg/kg 경구(마우스),회복(mRNA),N27,근섬유 type 2(2A·2X·2B),,D01,5,D01-p05-3.5,it was confirmed that the ATE group significantly restored them
+R28,N06,ATE 50–200 μg/mL(C2C12),상향(발현),N28,IL-10,,D01,5,D01-p05-3.7,was significantly decreased by DEX and was dose-dependently up-regulated by ATE treatment
+R29,N06,ATE 50–200 μg/mL(C2C12),상향(발현),N29,IGF-1R,,D01,5,D01-p05-3.7,The reduced expression of IGF-1R was dose-dependently increased by ATE
+R30,N04,부추 추출물(ATE),발현 변화 없음,N30,IGF-1,,D01,8,D01-p08-4-2,ATE did not directly increase IGF-1 expression
+R31,N08,DEX 1 mg/kg/일 복강(마우스),억제(활성),N24,PI3K/AKT/mTOR 경로,,D01,7,D01-p07-4,DEX is known to suppress PI3K and AKT activity
+R32,N08,DEX 1 mg/kg/일 복강(마우스),상향(발현),N22,MuRF1,,D01,7,D01-p07-4,resulting in the upregulation of atrophy-related genes such as MuRF1 and Atrogin-1
+R33,N08,DEX 1 mg/kg/일 복강(마우스),상향(발현),N23,Atrogin-1,,D01,7,D01-p07-4,resulting in the upregulation of atrophy-related genes such as MuRF1 and Atrogin-1
+R34,N04,부추 추출물(ATE),예측 표적 수,N16,표적 유전자 25개,25개,D01,5,D01-p05-3.7,a total of 25 target genes were predicted
+R35,N04,부추 추출물(ATE),유의 KEGG 경로,N17,KEGG 유의 경로 75개,75개,D01,5,D01-p05-3.7,A total of 75 pathways were significantly enriched in KEGG
+R36,N04,부추 추출물(ATE),용도(주장),N31,근위축 완화,,D01,10,D01-p10-5,"ATE effectively attenuated DEX-induced reductions in muscle mass, grip strength, and muscle fiber integrity"
+R37,N04,부추 추출물(ATE),용도(가능성),N32,기능성 식품 소재,,D01,10,D01-p10-5,ATE has potential as a functional food ingredient for preventing or alleviating muscle loss
+R38,N05,ATE 500 mg/kg 경구(마우스),환산 투여량,N18,2.43 g 분말/일(60 kg 성인 환산),2.43 g/일,D01,10,D01-p10-4-2,this translates to about 2.43 g of powder per day
+R39,N18,2.43 g 분말/일(60 kg 성인 환산),근거(실현 가능),N32,기능성 식품 소재,,D01,10,D01-p10-4-2,the evaluation was conducted at a dose feasible for commercial functional food development
+R40,N04,부추 추출물(ATE),효능 미검증,N33,연령성 근감소증 치료(미검증),,D01,7,D01-p06-4-2,"Validation in naturally aged animals and, ultimately, in older adults is required"

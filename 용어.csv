@@ -1,28 +1,34 @@
-﻿개체ID,대표어,유형,동의어_변형(같은 말은 한 점으로)
-E01,"Allium tuberosum",원료,"AT | garlic chive | Chinese chive | 부추"
-E02,"50% 에탄올 추출(1:20, 100℃, 3h)",공정,"reflux extraction | ethanol extraction"
-E03,"동결건조",공정,"freeze-dried"
-E04,"ATE",산물,"Allium tuberosum extract | 부추 추출물"
-E05,"ATE 500 mg/kg/day 경구 3주",조건,"500 mg/kg ATE"
-E06,"ATE 50-200 µg/mL 24h",조건,"50-200 g/mL ATE"
-E07,"DEX 1 mg/kg/day 복강 3주",조건,"dexamethasone 1 mg/kg"
-E08,"DEX 300 µM 24h (C2C12)",조건,"300 M dexamethasone"
-E09,"총페놀 40.98 mg GAE/g",값,""
-E10,"총플라보노이드 11.92 mg CE/g",값,""
-E11,"DPPH IC50 8.13 mg/mL",값,""
-E12,"ABTS IC50 3.09 mg/mL",값,""
-E13,"네트워크약리학 표적 25개(75 KEGG 경로)",값,"238 genes / 331 genes"
-E14,"근육 위축 완화(근육량·악력·단면적 회복)",용도,"muscle atrophy attenuation"
-E15,"기능성 식품 소재",용도,"functional food"
-E16,"DEX",대상,"dexamethasone | 덱사메타손"
-E17,"PI3K/AKT/mTOR 합성 경로",대상,"PI3K | AKT | Akt | mTOR | S6K1"
-E18,"MuRF1",대상,"MuRF-1 | Murf1"
-E19,"Atrogin-1",대상,""
-E20,"MyoD / myogenin",대상,"MyoD | Myogenin"
-E21,"근섬유 유형 Myh(7/2/1/4)",대상,"Type 1 | Type 2a | Type 2x | Type 2b"
-E22,"IL-10",대상,""
-E23,"IGF-1R",대상,"IGF-1 receptor"
-E24,"C2C12 근관세포",대상,"C2C12 myotubes"
-E25,"ICR 마우스",대상,"ICR mice"
-E26,"근육 위축(DEX 유도)",대상,"muscle atrophy | sarcopenia-like atrophy"
-E27,"악력·근육량·섬유 단면적(CSA)",값,"grip strength | muscle weight | CSA"
+﻿용어ID,대표어,틀,변형(원문 표기),비고
+N01,부추(Allium tuberosum),원료,Allium tuberosum | garlic chives | garlic chive | Chinese chive,약어 AT
+N02,"50% 에탄올 추출(1:20, 100℃, 3시간)",공정,50% ethanol,
+N03,동결건조,공정,freeze-dried,
+N04,부추 추출물(ATE),산물,ATE | Allium tuberosum extract,원료 AT와 별개 점
+N05,ATE 500 mg/kg 경구(마우스),조건,500 mg/kg ATE | 500 mg/kg,마우스 투여 조건
+N06,ATE 50–200 μg/mL(C2C12),조건,50-200 μg/mL ATE,세포 처리 조건
+N07,DEX 300 μM·24 h(세포),조건,300 μM dexamethasone,위축 유도
+N08,DEX 1 mg/kg/일 복강(마우스),조건,dexamethasone at 1 mg/kg | dexamethasone (DEX) | DEX,위축 유도
+N09,C2C12 근관세포,조건,C2C12 myotubes | C2C12,시험계(세포)
+N10,ICR 마우스,조건,ICR mice,시험계(동물)
+N11,총페놀 40.98 ± 0.74 mg GAE/g,값,40.98,"주인: ATE, Table 1"
+N12,플라보노이드 11.92 ± 0.81 mg CE/g,값,11.92,"주인: ATE, Table 1"
+N13,DPPH IC50 8.13 ± 0.62 mg/mL,값,8.13,"주인: ATE, Table 1"
+N14,ABTS IC50 3.09 ± 0.28 mg/mL,값,3.09,"주인: ATE, Table 1"
+N15,세포독성 없음(10–1000 μg/mL),값,10 to 1000 μg/mL,"주인: ATE, C2C12 생존율"
+N16,표적 유전자 25개,값,25 target genes,주인: 네트워크약리학(ATE 성분)
+N17,KEGG 유의 경로 75개,값,75 pathways,본문 p5 기준(Fig.6 설명은 '75 targets'로 불일치)
+N18,2.43 g 분말/일(60 kg 성인 환산),값,2.43 g of powder per day,주인: ATE 500 mg/kg 환산
+N19,악력,지표·표적,grip strength,
+N20,근육량(대퇴사두근·전경골근·비복근),지표·표적,muscle weights | muscle mass,
+N21,근섬유 단면적(CSA),지표·표적,cross-sectional area | CSA,
+N22,MuRF1,지표·표적,MuRF-1 | MuRF1 | Murf1,E3 유비퀴틴 리가제
+N23,Atrogin-1,지표·표적,Atrogin-1,E3 유비퀴틴 리가제
+N24,PI3K/AKT/mTOR 경로,지표·표적,PI3K/AKT/mTOR | PI3K/Akt/mTOR,단백질 합성 경로
+N25,MyoD,지표·표적,MyoD,
+N26,myogenin,지표·표적,myogenin,
+N27,근섬유 type 2(2A·2X·2B),지표·표적,type 2A (Myh2) | Myh2 | Myh1 | Myh4,
+N28,IL-10,지표·표적,IL-10,
+N29,IGF-1R,지표·표적,IGF-1R,
+N30,IGF-1,지표·표적,IGF-1,
+N31,근위축 완화,용도,muscle atrophy,주장된 용도
+N32,기능성 식품 소재,용도,functional food ingredient | functional food,주장된 용도(가능성 수준)
+N33,연령성 근감소증 치료(미검증),용도,age-related sarcopenia,저자가 '직접 증거 아님'이라 명시
